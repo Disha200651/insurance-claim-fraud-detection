@@ -1,0 +1,25 @@
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data & trained model artifacts
+data/raw/*.csv
+data/processed/*
+!data/processed/.gitkeep
+models/*.joblib
+models/*.json
+*.db
+*.sqlite3
+
+# Environment & editor files
+.env
+.vscode/
+.idea/
+*.log
